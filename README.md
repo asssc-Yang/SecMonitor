@@ -258,13 +258,19 @@ Windows 下用 `gradlew.bat`。也可用 Android Studio 直接打开本目录。
 
 ### 现成 APK（v1.8.0）
 
+> **👉 直接下载：[GitHub Releases · v1.8.0](https://github.com/asssc-Yang/SecMonitor/releases/tag/v1.8.0)**（也随仓库保存在 `dist/`）
+
 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- |
-| `dist/SecMonitor-1.8.0-release.apk` | 5.28 MB | `F3B80AEBC9E24679149047AB29ACEA25918F9B493BA6B60954EA791A32056F30` |
-| `dist/SecMonitor-1.8.0-debug.apk` | 6.49 MB | `6F32D392250B52332349F0D567E8992366D080DCFE7CFA256C5DF2C4B310CF7F` |
+| [`SecMonitor-1.8.0-release.apk`](https://github.com/asssc-Yang/SecMonitor/releases/download/v1.8.0/SecMonitor-1.8.0-release.apk)（推荐） | 5.28 MB | `F3B80AEBC9E24679149047AB29ACEA25918F9B493BA6B60954EA791A32056F30` |
+| [`SecMonitor-1.8.0-debug.apk`](https://github.com/asssc-Yang/SecMonitor/releases/download/v1.8.0/SecMonitor-1.8.0-debug.apk) | 6.49 MB | `6F32D392250B52332349F0D567E8992366D080DCFE7CFA256C5DF2C4B310CF7F` |
+
+- **release**：已 zipalign + v2/v3 签名的正式版，适合直接安装体验；
+- **debug**：可调试构建，适合看日志 / 调试；
+- 需要 **Android 7.0（API 24）及以上**；首次启动**不申请任何运行时权限**。
 
 `dist/secmonitor-demo.jks` 是**演示签名密钥**（alias / storepass / keypass 均为 `secmonitor`），
-仅用于测试分发；已 zipalign + v2/v3 签名。
+仅用于测试分发。
 
 ```bash
 adb install -r dist/SecMonitor-1.8.0-release.apk
