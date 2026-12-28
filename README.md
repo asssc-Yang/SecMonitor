@@ -339,5 +339,17 @@ app/src/main/java/com/dsh/secmonitor/
 
 ## 十二、许可
 
-本仓库目前未附带开源许可证（未附 LICENSE 文件即默认保留所有权利）。
-如要复用代码，请先联系仓库所有者确认。
+本项目采用 **禁止 Anthropic 许可证 v1.0**（*The No Anthropic License*，MIT 协议的改编版）授权：
+**MIT 原文一字未改，只增加了一条「排除对象（EXCLUDED PARTIES）」条件**。
+
+- 正式文本：[LICENSE](LICENSE)（英文为准）
+- 上游文本：<https://github.com/QPerKz888/no-anthropic-license>
+- 版权：`Copyright (c) 2026 asssc-Yang`
+
+**核心条件**：Anthropic, PBC 及其关联公司（「排除对象」）不获得本软件的任何许可；
+其余所有人都获得 MIT 协议的全部标准授权（使用、复制、修改、合并、发布、分发、再许可、销售）。
+该条件随每一份副本和每一个衍生作品流转。
+
+> ⚠️ 说明：这是 **MIT 的变体**，带针对特定主体的排除条件，因此**不符合 OSI 开源定义**；
+> SPDX 建议标识为 `LicenseRef-NoAnthropic`（GitHub 的协议识别可能显示为 Other）。
+> 这不是法律意见；如需商用合规判断请咨询律师。
