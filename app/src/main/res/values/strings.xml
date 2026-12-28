@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安全监测面板</string>
+
+    <string name="title_touch_probe">触摸遮挡检测</string>
+    <string name="title_protected">受保护页面（FLAG_SECURE）</string>
+    <string name="title_history">风险事件记录</string>
+    <string name="title_capabilities">检测能力与权限</string>
+
+    <string name="label_status_icon">安全状态图标</string>
+    <string name="label_warning_icon">风险警告图标</string>
+
+    <!-- 通用 -->
+    <string name="action_acknowledge">确认并归档</string>
+    <string name="action_hide_temporarily">暂时隐藏</string>
+    <string name="action_clear_history">清空历史记录</string>
+    <string name="action_view_all">查看全部</string>
+    <string name="action_close">关闭</string>
+    <string name="action_ok">知道了</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_open_touch_probe">打开触摸遮挡检测页</string>
+    <string name="action_open_protected">打开受保护页面</string>
+    <string name="action_view_capabilities">查看检测能力详情</string>
+    <string name="action_view_detail">查看详情</string>
+
+    <!-- 主页各区块标题 -->
+    <string name="section_current_risk">当前风险状态</string>
+    <string name="section_live_status">实时检测项</string>
+    <string name="section_screenshot_guard">截图防护（FLAG_SECURE）</string>
+    <string name="section_events">风险事件记录</string>
+    <string name="section_capability">检测能力与权限状态</string>
+
+    <!-- 风险卡字段 -->
+    <string name="field_risk_type">风险类型</string>
+    <string name="field_risk_time">发生时间</string>
+    <string name="field_risk_state">当前检测状态</string>
+    <string name="field_risk_reason">风险原因</string>
+    <string name="field_risk_measure">可采取的措施</string>
+
+    <!-- 主页静态文本 -->
+    <string name="guard_switch_title">启用截图防护</string>
+    <string name="guard_note">FLAG_SECURE 可阻止系统截图、录屏以及最近任务列表中的预览，但不能阻止外部相机拍摄屏幕，也不能保证阻止所有截图途径。</string>
+    <string name="local_only_note">所有事件记录仅保存在本机（SharedPreferences），应用不申请网络权限，不上传任何数据。</string>
+    <string name="history_empty">暂无风险事件记录。</string>
+    <string name="history_clear_confirm_title">清空历史记录？</string>
+    <string name="history_clear_confirm_message">将删除本机保存的全部风险事件记录，此操作不可撤销。</string>
+    <string name="history_cleared">历史记录已清空。</string>
+
+    <!-- 触摸检测页 -->
+    <string name="probe_intro_title">本页为事件级检测</string>
+    <string name="probe_intro_body">遮挡判定只在触摸事件发生时进行。系统没有报告遮挡标志，并不代表持续监控后确认不存在悬浮窗，也不代表某个具体应用正在覆盖本页面。</string>
+    <string name="probe_switch_filter">对敏感控件启用 setFilterTouchesWhenObscured(true)</string>
+    <string name="probe_switch_block">拦截被判定为完全遮挡的触摸事件</string>
+    <string name="probe_area_hint">在此区域点击以产生触摸事件</string>
+    <string name="probe_sensitive_action">执行敏感操作（受保护）</string>
+    <string name="probe_normal_action">执行普通操作（仅警告）</string>
+    <string name="probe_baseline">记录一次正常触摸基线</string>
+    <string name="probe_last_event">最近一次触摸事件</string>
+    <string name="probe_blocked_count">累计拦截次数</string>
+    <string name="probe_sensitive_done">敏感操作已执行（未被遮挡）。</string>
+    <string name="probe_sensitive_refused">已拦截：本次触摸被判定为受到遮挡，敏感操作未执行。</string>
+    <string name="probe_normal_done">普通操作已执行。</string>
+
+    <!-- 受保护页面 -->
+    <string name="protected_state_on">当前页面已开启 FLAG_SECURE，系统截图与录屏通常会被阻止或产生空白画面。</string>
+    <string name="protected_state_off">当前页面未开启 FLAG_SECURE。</string>
+    <string name="protected_sample_title">受保护的示例内容</string>
+    <string name="protected_sample_body">这段内容用于验证截图防护效果：请在开启防护后尝试系统截图/录屏，再关闭防护后重试并对比结果。</string>
+
+    <!-- 检测能力 -->
+    <string name="capability_system_info">系统与版本信息</string>
+    <string name="capability_list">检测能力明细</string>
+    <string name="capability_permission">权限声明</string>
+
+    <string name="title_privacy">隐私检测（屏幕共享·输入法·剪切板）</string>
+    <string name="action_open_privacy">打开隐私检测页</string>
+    <string name="action_refresh">重新检测</string>
+    <string name="action_ime_settings">打开系统输入法设置</string>
+    <string name="action_write_clip">写入普通测试内容到剪切板</string>
+    <string name="action_write_sensitive_clip">写入被标记为敏感的测试内容</string>
+    <string name="title_root_check">设备完整性：Root / 虚拟化 / Bootloader</string>
+    <string name="title_identity">应用身份（安装数据）</string>
+    <string name="action_open_identity">应用身份 / 安装数据</string>
+    <string name="identity_card_hint">部分应用会按包名/签名针对性隐藏行为。这里可以生成新的身份方案，并按提示重新构建，让新旧身份共存。</string>
+    <string name="section_current_identity">当前真实身份</string>
+    <string name="section_identity_plan">身份轮换方案（构建期生效）</string>
+    <string name="action_generate_identity">生成随机身份（乱码包名）</string>
+    <string name="action_save_identity">保存为方案</string>
+    <string name="action_copy_identity_cmd">复制方案与命令</string>
+    <string name="action_clear_identity">清除方案</string>
+    <string name="action_reload_identity">重新读取当前身份</string>
+    <string name="identity_field_hint">自定义包名，例如 com.example.a1b2c3</string>
+    <string name="identity_note">为什么不能在这里直接改？
+
+包名（applicationId）与签名在**构建时**就被固化进了 APK，运行中的进程无法修改自己的包名或签名——这是 Android 的硬性设计，没有任何公开 API 可以绕过。
+
+所以本页做的是：生成并校验一个新的身份方案，把可直接执行的构建/签名命令准备好；真正的生效需要重新构建并在设备上安装。不同包名会被系统视为两个不同应用，因此新旧版本可以共存。
+
+如果同时轮换了签名密钥，同名覆盖安装会失败，必须先卸载旧版。签名密钥一旦用于发布就要妥善保管：用于分发后不要轻易更换，否则用户无法平滑升级。</string>
+    <string name="action_open_root">打开 Root 检测页</string>
+    <string name="action_recheck">重新检测</string>
+    <string name="section_root_checks">Root / 系统完整性检查项</string>
+    <string name="section_runtime_integrity">运行时完整性（不参与 root 判定）</string>
+    <string name="section_environment">虚拟化环境（虚拟机 / 模拟器 / 多开容器）</string>
+    <string name="section_enhanced_mode">检测模式（默认零权限 / 可选增强模式）</string>
+    <string name="enhanced_mode_switch">开启增强检测模式</string>
+    <string name="enhanced_mode_desc">默认标准模式不申请任何运行时权限，也不主动触发 su 弹窗。\n开启增强模式后，可按需授予电话状态、定位、蓝牙权限以检测模拟号码/SIM、虚拟 Wi-Fi、蜂窝基站、蓝牙适配器，并启用动态传感器抖动采样与可选的主动 su 探测。</string>
+    <string name="enhanced_su_switch">允许主动 su 提权探测（可能弹出 Root 管理器授权框）</string>
+    <string name="enhanced_request_permissions">申请增强检测所需权限</string>
+    <string name="enhanced_open_settings">前往系统应用设置管理权限</string>
+    <string name="enhanced_all_granted">已获得全部增强检测权限</string>
+    <string name="environment_note">标准模式参考 strazzere/anti-emulator 与 OWASP MASTG 思路，全部使用公开 API 与公开系统节点（无需任何运行时权限），覆盖 Build 标识、模拟器专有路径、getprop 与 ARM 转译层、/proc 与 /sys DMI/VirtIO、OpenGL GPU 渲染器、MediaCodec 编解码器、传感器、输入设备、硬件特性、ABI、温控/调频拓扑、电池特征、模拟器包名与多开容器路径。
+
+增强模式（默认关闭）支持按需授权电话/定位/蓝牙权限并执行动态传感器实时采样；未授予权限的项一律如实标为「无法检查」。
+
+检测只能尽力而为：定制系统镜像、被改写的属性与隐蔽虚拟化方案都能让检查失效，因此「未检测到」只显示为灰色未知。处于虚拟机中本身不是攻击，只意味着结论可信度下降。</string>
+    <string name="section_device_info">设备与构建信息</string>
+    <string name="root_checking">正在检测…（含硬件密钥证明、内存映射/挂载表解析、EGL GPU 探针与属性核查，在后台执行）</string>
+    <string name="root_note">检测引擎结合 RootBeer 0.1.2（逐项调用）与本项目自研深度检查：Bootloader 锁、TEE 硬件密钥证明（Key Attestation）、SELinux 状态、系统安全属性明细、/proc/self/maps 注入/Hook 模块、/proc/self/mounts 异常挂载（Magisk / KernelSU / OverlayFS）、Xposed/LSPosed/Frida 运行时特征、PATH 与系统目录写权限、TracerPid 与用户 CA 证书。默认标准模式不申请任何运行时权限，包名查询依赖 Manifest 中的 &lt;queries&gt; 声明。
+
+增强模式（默认关闭）支持用户显式开启主动 su 提权探测与受限目录（/data/adb）核查。
+
+必须如实说明：root 检测在原理上只能尽力而为。Magisk DenyList / Zygisk、KernelSU 隐藏、随机包名与自定义内核都可能让检查失效，因此「未检测到」只显示为灰色未知，不等于设备未被 root；反过来，root 本身也不等于设备被恶意利用——用户自己刷机 root 会命中同样的证据。
+
+若某项能力受限（例如原生库不可加载、硬件证明不支持或未授权限），会严格标记为「无法检查」而不是「未发现」。</string>
+    <string name="section_input_origin">输入来源检测（键入 / 粘贴）</string>
+    <string name="origin_field_hint">在这里键入或粘贴内容（长按菜单 / 浮动工具栏 / Ctrl+V 粘贴）</string>
+    <string name="action_clear_input">清空</string>
+    <string name="origin_highlight_switch">用底色标记粘贴进来的片段</string>
+    <string name="origin_note">本检测只作用于本应用自己的输入框。判定依据是「键入经过输入法通道、系统粘贴不经过」，因此不读取剪贴板内容；输入法自带的剪贴板、常用语、联想词同样走输入法通道，会被显示为「键入」。</string>
+    <string name="section_screen_share">屏幕共享与投屏</string>
+    <string name="section_ime">输入法与软键盘</string>
+    <string name="section_clipboard">剪切板</string>
+    <string name="section_devices">当前显示设备</string>
+    <string name="section_ime_list">已启用输入法</string>
+    <string name="section_clip_info">最近一次剪切板变化</string>
+    <string name="ime_field_normal">普通输入框（点击可唤出输入法，用于验证输入法可见性检测）</string>
+    <string name="ime_field_password">密码输入框（用于验证敏感输入场景）</string>
+    <string name="clip_privacy_note">本应用自身不读取剪切板内容，只用 getPrimaryClipDescription 读取内容类型与「是否被系统标记为敏感」。当你主动在输入框中粘贴时，由系统的粘贴实现读取剪切板并插入文本（任何支持粘贴的输入框都是如此），我们只记录「发生了粘贴」，不保留粘贴的内容。</string>
+    <string name="share_privacy_note">屏幕共享检测有两条线索：系统录制状态回调（Android 15+ 官方 API，最准确）与额外显示设备扫描（间接线索，可能误判）。两者都没有发现迹象，也不能证明屏幕绝对没有被共享（例如外部相机拍摄屏幕无法被检测）。</string>
+    <string name="status_updated_format">状态更新于 %1$s</string>
+    <string name="event_count_format">共 %1$d 条记录</string>
+    <string name="blocked_count_format">累计拦截 %1$d 次</string>
+</resources>

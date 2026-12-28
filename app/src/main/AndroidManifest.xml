@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      默认模式（无需运行时申请）：
+      - DETECT_SCREEN_CAPTURE：Android 14 (API 34) 及以上用于接收系统截图事件回调（install-time normal 权限）。
+    -->
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE" />
+
+    <!--
+      可选「增强检测模式」所需权限（默认模式绝不申请、绝不调用）：
+      以下运行时危险权限默认处于「未授予」状态；只有用户在「设备完整性」页面主动开启增强模式并点击
+      「申请增强检测所需权限」时，才会按需向系统发起授权请求。
+      - READ_PHONE_STATE：检测模拟器默认号码、语音信箱、SIM 状态及基带特征（不保存/上传原始号码）
+      - ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION：检测蜂窝基站、虚拟 Wi-Fi SSID 及模拟定位特征
+      - BLUETOOTH_CONNECT（API 31+）/ BLUETOOTH（API <= 30）：检测实体蓝牙硬件适配器是否存在及其名称
+      - ACCESS_WIFI_STATE：仅在增强模式开启且已授予位置权限时，用于读取当前 Wi-Fi SSID 是否为 AndroidWifi / VirtWifi
+      本项目依然明确不申请：SYSTEM_ALERT_WINDOW / PACKAGE_USAGE_STATS / QUERY_ALL_PACKAGES / 无障碍 / 存储 / 相机 / 录音 / 网络。
+    -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH"
+        android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!--
+      包可见性声明（Android 11 / API 30 及以上必需）：
+      Root / Hook / 模拟器 / 多开容器包名检查依赖逐个列出的具体包名，
+      不使用 QUERY_ALL_PACKAGES 权限：最小可见性，不扩大数据访问范围。
+    -->
+    <queries>
+        <package android:name="catch_.me_.if_.you_.can_" />
+        <package android:name="cc.madkite.freedom" />
+        <package android:name="com.alephzain.framaroot" />
+        <package android:name="com.allinone.free" />
+        <package android:name="com.amphoras.hidemyroot" />
+        <package android:name="com.amphoras.hidemyrootadfree" />
+        <package android:name="com.android.camera.update" />
+        <package android:name="com.android.vending.billing.InAppBillingService.COIN" />
+        <package android:name="com.android.vending.billing.InAppBillingService.LUCK" />
+        <package android:name="com.android.wp.net.log" />
+        <package android:name="com.baseappfull.fwd" />
+        <package android:name="com.blackmartalpha" />
+        <package android:name="com.charles.lpoqasert" />
+        <package android:name="com.chelpus.lackypatch" />
+        <package android:name="com.chelpus.luckypatcher" />
+        <package android:name="com.cih.game_cih" />
+        <package android:name="com.devadvance.rootcloak" />
+        <package android:name="com.devadvance.rootcloakplus" />
+        <package android:name="com.dimonvideo.luckypatcher" />
+        <package android:name="com.dv.marketmod.installer" />
+        <package android:name="com.formyhm.hideroot" />
+        <package android:name="com.formyhm.hiderootPremium" />
+        <package android:name="com.kingo.root" />
+        <package android:name="com.kingroot.kinguser" />
+        <package android:name="com.koushikdutta.rommanager" />
+        <package android:name="com.koushikdutta.rommanager.license" />
+        <package android:name="com.koushikdutta.superuser" />
+        <package android:name="com.noshufou.android.su" />
+        <package android:name="com.noshufou.android.su.elite" />
+        <package android:name="com.ramdroid.appquarantine" />
+        <package android:name="com.ramdroid.appquarantinepro" />
+        <package android:name="com.repodroid.app" />
+        <package android:name="com.saurik.substrate" />
+        <package android:name="com.smedialink.oneclickroot" />
+        <package android:name="com.solohsu.android.edxp.manager" />
+        <package android:name="com.thirdparty.superuser" />
+        <package android:name="com.topjohnwu.magisk" />
+        <package android:name="com.xmodgame" />
+        <package android:name="com.yellowes.su" />
+        <package android:name="com.zachspong.temprootremovejb" />
+        <package android:name="com.zhiqupk.root.global" />
+        <package android:name="com.zmapp" />
+        <package android:name="de.robv.android.xposed.installer" />
+        <package android:name="eu.chainfire.supersu" />
+        <package android:name="org.blackmart.market" />
+        <package android:name="org.creeplays.hack" />
+        <package android:name="org.meowcat.edxposed.manager" />
+        <package android:name="org.mobilism.android" />
+        <!-- 现代 Root / Hook / 隐藏工具 -->
+        <package android:name="me.weishu.kernelsu" />
+        <package android:name="me.weishu.kernelsu.debug" />
+        <package android:name="com.rifsxd.ksunext" />
+        <package android:name="com.shirkneko.sukisu" />
+        <package android:name="me.shirkneko.sukisu" />
+        <package android:name="com.sukisu.ultra" />
+        <package android:name="com.rsuntk.kernelsu" />
+        <package android:name="com.kowx712.kernelsu" />
+        <package android:name="me.bmax.apatch" />
+        <package android:name="me.bmax.apatch.debug" />
+        <package android:name="me.garfieldhan.apatch.next" />
+        <package android:name="com.topjohnwu.magisk.debug" />
+        <package android:name="io.github.huskydg.magisk" />
+        <package android:name="io.github.vvb2060.magisk" />
+        <package android:name="org.lsposed.manager" />
+        <package android:name="io.github.lsposed.manager" />
+        <package android:name="org.lsposed.lspatch" />
+        <package android:name="com.jingmatrix.lspatch" />
+        <package android:name="com.fox2code.mmm" />
+        <package android:name="com.dergoogler.mmrl" />
+        <package android:name="com.sanmer.mrepo" />
+        <package android:name="com.tsng.hidemyapplist" />
+        <package android:name="icu.nullptr.applistdetector" />
+        <package android:name="moe.shizuku.privileged.api" />
+        <!-- 常见模拟器组件与多开/虚拟容器 -->
+        <package android:name="com.bluestacks.appmart" />
+        <package android:name="com.bluestacks.settings" />
+        <package android:name="com.bluestacks.home" />
+        <package android:name="com.bignox.app.store.hd" />
+        <package android:name="com.vphone.launcher" />
+        <package android:name="com.microvirt.launcher" />
+        <package android:name="com.mumu.launcher" />
+        <package android:name="com.ldmnq.launcher3" />
+        <package android:name="com.google.android.launcher.layouts.genymotion" />
+        <package android:name="com.vmos.pro" />
+        <package android:name="com.vmos.glb" />
+        <package android:name="com.vphonegaga.titan" />
+        <package android:name="com.lbe.parallel.intl" />
+        <package android:name="com.excelliance.dualaid" />
+        <package android:name="com.ludashi.dualspace" />
+        <package android:name="me.weishu.exp" />
+        <package android:name="io.va.exposed" />
+        <package android:name="top.niunaijun.blackboxa64" />
+        <!-- 公开 Intent 查询：识别 Xposed/LSPosed 模块设置入口与桌面启动项元数据（非 QUERY_ALL_PACKAGES） -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="de.robv.android.xposed.category.MODULE_SETTINGS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <!-- 虚拟环境 / 多开类应用（v1.7.0 复刻项使用） -->
+        <package android:name="io.virtualapp" />
+        <package android:name="com.vmos.pro" />
+        <package android:name="com.vmos.lite" />
+        <package android:name="com.lbe.parallel" />
+        <package android:name="com.lbe.parallel.intl" />
+        <package android:name="com.excelliance.multiaccounts" />
+        <package android:name="com.excelliance.dualaid" />
+        <package android:name="com.parallel.space.lite" />
+    </queries>
+
+    <application
+        android:name=".MonitorApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SecMonitor">
+
+        <activity
+            android:name=".ui.MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.TouchProbeActivity"
+            android:exported="false"
+            android:label="@string/title_touch_probe" />
+
+        <activity
+            android:name=".ui.ProtectedContentActivity"
+            android:exported="false"
+            android:label="@string/title_protected" />
+
+        <activity
+            android:name=".ui.EventHistoryActivity"
+            android:exported="false"
+            android:label="@string/title_history" />
+
+        <activity
+            android:name=".ui.PrivacyMonitorActivity"
+            android:exported="false"
+            android:label="@string/title_privacy" />
+
+        <activity
+            android:name=".ui.IdentityActivity"
+            android:exported="false"
+            android:label="@string/title_identity" />
+
+        <activity
+            android:name=".ui.RootCheckActivity"
+            android:exported="false"
+            android:label="@string/title_root_check" />
+
+        <activity
+            android:name=".ui.CapabilitiesActivity"
+            android:exported="false"
+            android:label="@string/title_capabilities" />
+    </application>
+
+</manifest>

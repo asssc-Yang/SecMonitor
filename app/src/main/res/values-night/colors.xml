@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#9CC4FF</color>
+    <color name="surface_bg">#101318</color>
+    <color name="surface_card">#1B1F26</color>
+    <color name="surface_card_stroke">#2E3540</color>
+    <color name="text_primary">#ECF0F6</color>
+    <color name="text_secondary">#AEB8C6</color>
+    <color name="text_tertiary">#8B95A3</color>
+
+    <color name="risk_normal">#5FCB7B</color>
+    <color name="risk_normal_container">#12351C</color>
+    <color name="risk_normal_on_container">#B7F0C4</color>
+
+    <color name="risk_guarded">#7CC7F0</color>
+    <color name="risk_guarded_container">#0C2A3D</color>
+    <color name="risk_guarded_on_container">#B9E2F8</color>
+
+    <color name="risk_status">#B8C0CC</color>
+    <color name="risk_status_container">#262B33</color>
+    <color name="risk_status_on_container">#D8DEE7</color>
+    <color name="risk_unknown">#B8C0CC</color>
+    <color name="risk_unknown_container">#262B33</color>
+    <color name="risk_unknown_on_container">#D8DEE7</color>
+    <color name="risk_capability">#B8C0CC</color>
+    <color name="risk_capability_container">#262B33</color>
+    <color name="risk_capability_on_container">#D8DEE7</color>
+
+    <color name="risk_notice">#F2C36B</color>
+    <color name="risk_notice_container">#3A2A08</color>
+    <color name="risk_notice_on_container">#FFE1A6</color>
+
+    <color name="risk_potential">#FFB68A</color>
+    <color name="risk_potential_container">#3D1E0A</color>
+    <color name="risk_potential_on_container">#FFD8BE</color>
+
+    <color name="risk_high">#FFB4AB</color>
+    <color name="risk_high_container">#4A1210</color>
+    <color name="risk_high_on_container">#FFDAD6</color>
+
+    <color name="risk_event">#FFB4AB</color>
+    <color name="risk_event_container">#4A1210</color>
+    <color name="risk_event_on_container">#FFDAD6</color>
+
+    <color name="risk_on_accent">#FF10161C</color>
+    <color name="risk_on_accent_variant">#D910161C</color>
+</resources>

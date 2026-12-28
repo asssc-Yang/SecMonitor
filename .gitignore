@@ -1,0 +1,15 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build
+
+# 身份轮换（由 tools/rotate-identity.ps1 生成，属于本机配置，不应提交）
+identity.properties
+keystore/
